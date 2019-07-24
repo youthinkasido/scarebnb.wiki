@@ -50,15 +50,14 @@
 | modified       | dateTime  |                       |
 |                |           |                       |
 
-# **Property Amenities** 
+# **Spot Amenities** 
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | property_id | integer   | not null, foreign key |
 | amenity_id  | integer   | not null, foreign key |
-| created     | dateTime  | not null              |
-| modified    | dateTime  |                       |
+
 
 # **Amenities** 
 
@@ -92,10 +91,28 @@
 |             	|           	|                       	|
 
 
+# **Reviews** 
+| column name 	| data type 	| details               	|
+|-------------	|-----------	|-----------------------	|
+| id          	| integer   	| not null, primary key 	|
+| comment     	| integer   	| not null, foreign key 	|
+| user_id   	| integer   	| not null, foreign key 	|
+
+
+
 # **Spot Bookings** 
 | column name 	| data type 	| details               	|
 |-------------	|-----------	|-----------------------	|
 | id          	| integer   	| not null, primary key 	|
 | spot_id     	| integer   	| not null, foreign key 	|
 | booking_id   	| integer   	| not null, foreign key 	|
+|             	|           	|                       	|
+
+
+# **Bookings** 
+| column name 	| data type 	| details               	|
+|-------------	|-----------	|-----------------------	|
+| id          	| integer   	| not null, primary key 	|
+| start_date    | integer   	| not null, foreign key 	|
+| end_date   	| integer   	| not null, foreign key 	|
 |             	|           	|                       	|
