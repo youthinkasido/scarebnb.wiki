@@ -11,20 +11,21 @@
                 country: 'US',
                 state: 'South Carolina', 
                 city: 'Hilton Head'
-                neighbourhood: 'map',
+                neighborhood: 'map',
                 bedrooms: 2,
                 bathrooms: 2,
                 rating: 10,
-                total_cost: 500.00,
                 amenities: ['gym', 'pool', 'spa' ,'beach', 'billiards']
                 images: ['front.jpg','back.jpg','side.jpg']
+                reviews_id: [1,4,22,19,76
             },
 
             users: {
                 id: 1
                 first_name: 'Lenny',
                 last_name:  'D'Shwartz',
-                email: 'theshwartzenator@gmail.com'
+                email: 'theshwartzenator@gmail.com',
+                booking_ids: [193,35,16]
             },
             reviews: {
                 id: 1
@@ -33,9 +34,12 @@
                 rating: 3
             },
              bookings: {
-                id: 1
+                id: 1,
+                spot_id: 8,
+                booker_id: 84,
                 start_date: '10/05/19',
-                end_date: '10/15/19',
+                end_date: '10/10/19',
+                price_per_day: 105,
                 guests: 4
             },
                 
