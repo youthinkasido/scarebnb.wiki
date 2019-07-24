@@ -83,3 +83,20 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | dateTime  | not null                  |
 | updated_at      | dateTime  | not null                  |
+
+# **Spot Reviews ** 
+| column name 	| data type 	| details               	|
+|-------------	|-----------	|-----------------------	|
+| id          	| integer   	| not null, primary key 	|
+| spot_id     	| integer   	| not null, foreign key 	|
+| review_id   	| integer   	| not null, foreign key 	|
+|             	|           	|                       	|
+
+
+# **Spot Bookings ** 
+| column name 	| data type 	| details               	|
+|-------------	|-----------	|-----------------------	|
+| id          	| integer   	| not null, primary key 	|
+| spot_id     	| integer   	| not null, foreign key 	|
+| booking_id   	| integer   	| not null, foreign key 	|
+|             	|           	|                       	|
