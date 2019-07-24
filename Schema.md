@@ -36,3 +36,16 @@
 | icon_image  | image     | not null              |
 | created     | string    | not null              |
 | modified    | string    |                       |
+
+# **Property Reviews**
+
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| property_id    | integer   | not null, foreign key |
+| review_by_user | string    | not null              |
+| comment        | text      | not null              |
+| rating         | integer   | not null              |
+| created        | dateTime  | not null              |
+| modified       | dateTime  |                       |
+|                |           |                       |
