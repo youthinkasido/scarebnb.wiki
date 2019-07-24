@@ -15,7 +15,7 @@
 | bathrooms        | integer   | not null              |
 | stay_start_date  | string    | not null              |
 | stay_end_date    | string    | not null              |
-
+| booking_id       | integer   | not null, foreign key |
 
 # **Property Images** 
 
