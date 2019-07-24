@@ -17,7 +17,7 @@
 | stay_end_date    | string    | not null              |
 
 
-**Property Images** 
+# **Property Images** 
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -26,3 +26,13 @@
 | added_by_user | string    | not null              |
 | image         | img       | not null              |
 | created       | integer   | not null, foreign key |
+
+#**Property Type** 
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| icon_image  | image     | not null              |
+| created     | string    | not null              |
+| modified    | string    |                       |
