@@ -84,4 +84,5 @@
 | guests        | integer       | not null               	|
 | spot_id       | integer       | not null, foreign key         |
 | booker_id     | integer       | not null, foreign key
+| price_per_day | integer       | not null
 
