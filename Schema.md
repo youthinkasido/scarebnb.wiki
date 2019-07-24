@@ -109,7 +109,8 @@
 | column name 	| data type 	| details               	|
 |-------------	|-----------	|-----------------------	|
 | id          	| integer   	| not null, primary key 	|
-| start_date    | integer   	| not null, foreign key 	|
-| end_date   	| integer   	| not null, foreign key 	|
+| start_date    | date  	| not null 	                |
+| end_date   	| date   	| not null 	                |
 | guests        | integer       | not null               	|
+| spot_id       | integer       | not null, foreign key
 
