@@ -27,7 +27,7 @@
 | image         | img       | not null              |
 | created       | integer   | not null, foreign key |
 
-#**Property Type** 
+# **Property Type** 
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
