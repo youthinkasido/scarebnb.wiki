@@ -113,9 +113,3 @@
 | end_date   	| integer   	| not null, foreign key 	|
 | guests        | integer       | not null               	|
 
-# **Ratings** 
-
-| column name 	| data type 	| details               	|
-|-------------	|-----------	|-----------------------	|
-| id          	| integer   	| not null, primary key 	|
-| rating        | integer   	| not null	                |
