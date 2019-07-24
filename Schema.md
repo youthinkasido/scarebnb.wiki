@@ -52,6 +52,16 @@
 | modified       | dateTime  |                       |
 |                |           |                       |
 
+# **Spot Reviews** 
+| column name 	| data type 	| details               	|
+|-------------	|-----------	|-----------------------	|
+| id          	| integer   	| not null, primary key 	|
+| spot_id     	| integer   	| not null, foreign key 	|
+| review_id   	| integer   	| not null, foreign key 	|
+|             	|           	|                       	|
+
+
+
 # **Spot Amenities** 
 
 | column name | data type | details               |
@@ -83,23 +93,6 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | dateTime  | not null                  |
 | updated_at      | dateTime  | not null                  |
-
-# **Spot Reviews** 
-| column name 	| data type 	| details               	|
-|-------------	|-----------	|-----------------------	|
-| id          	| integer   	| not null, primary key 	|
-| spot_id     	| integer   	| not null, foreign key 	|
-| review_id   	| integer   	| not null, foreign key 	|
-|             	|           	|                       	|
-
-
-# **Reviews** 
-| column name 	| data type 	| details               	|
-|-------------	|-----------	|-----------------------	|
-| id          	| integer   	| not null, primary key 	|
-| comment     	| integer   	| not null, foreign key 	|
-| user_id   	| integer   	| not null, foreign key 	|
-| spot_id   	| integer   	| not null, foreign key 	|
 
 
 
