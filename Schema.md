@@ -1,4 +1,4 @@
-# **Spot**
+# **spots**
 
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
@@ -15,13 +15,11 @@
 | neighborhood     | string    | not null              |
 | bedrooms         | integer   | not null              |
 | bathrooms        | integer   | not null              |
-| avail_start_date | date      | not null              |
-| avail_end_date   | date      | not null              |
-| booking_id       | integer   | not null, foreign key |
 | rating           | integer   | not null              |
-| total_cost       | integer   | not null          
+| spot_type        | string    | not null              |
+| icon_image       | image     | not null              |
 
-# **Spot Images** 
+# **spot_Images**  
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -29,7 +27,7 @@
 | property_id   | integer   | not null, foreign key |
 | image         | image     | not null              |
 
-# **Spot Type** 
+# **spot_Types** 
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -39,30 +37,21 @@
 | created     | string    | not null              |
 | modified    | string    |                       |
 
-# **Reviews**
+# **reviews**
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
 | property_id    | integer   | not null, foreign key |
-| review_by_user | string    | not null              |
+| reviewer_id    | integer   | not null, foreign key |
 | comment        | text      | not null              |
 | rating         | integer   | not null              |
 | created        | dateTime  | not null              |
 | modified       | dateTime  |                       |
 |                |           |                       |
 
-# **Spot Reviews** 
-| column name 	| data type 	| details               	|
-|-------------	|-----------	|-----------------------	|
-| id          	| integer   	| not null, primary key 	|
-| spot_id     	| integer   	| not null, foreign key 	|
-| review_id   	| integer   	| not null, foreign key 	|
-|             	|           	|                       	|
 
-
-
-# **Spot Amenities** 
+# **spot_Amenities** 
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -71,7 +60,7 @@
 | amenity_id  | integer   | not null, foreign key |
 
 
-# **Amenities** 
+# **amenities** 
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -81,36 +70,27 @@
 | created     | dateTime  | not null              |
 | modified    | dateTime  |                       |
 
-# **Users** 
+# **users** 
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | first_name      | string    | not null                  |
 | last_name       | string    | not null                  |
-| email           | string    | not null                  |
+| email           | string    | not null,indexed,unique   |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | dateTime  | not null                  |
 | updated_at      | dateTime  | not null                  |
 
 
-
-# **Spot Bookings** 
-| column name 	| data type 	| details               	|
-|-------------	|-----------	|-----------------------	|
-| id          	| integer   	| not null, primary key 	|
-| spot_id     	| integer   	| not null, foreign key 	|
-| booking_id   	| integer   	| not null, foreign key 	|
-|             	|           	|                       	|
-
-
-# **Bookings** 
+# **bookings** 
 | column name 	| data type 	| details               	|
 |-------------	|-----------	|-----------------------	|
 | id          	| integer   	| not null, primary key 	|
 | start_date    | date  	| not null 	                |
 | end_date   	| date   	| not null 	                |
 | guests        | integer       | not null               	|
-| spot_id       | integer       | not null, foreign key
+| spot_id       | integer       | not null, foreign key         |
+| booker_id     | integer       | not null, foreign key
 
