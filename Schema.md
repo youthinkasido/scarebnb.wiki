@@ -21,7 +21,7 @@
 | rating_id        | integer   | not null, foreign key |
 | total_cost       | integer   | not null          
 
-# **Property Images** 
+# **Spot Images** 
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
