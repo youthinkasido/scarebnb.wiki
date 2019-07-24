@@ -19,14 +19,6 @@
 | spot_type        | string    | not null              |
 | icon_image       | image     | not null              |
 
-# **spot_Images**  
-
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| property_id   | integer   | not null, foreign key |
-| image         | image     | not null              |
-
 # **spot_Types** 
 
 | column name | data type | details               |
