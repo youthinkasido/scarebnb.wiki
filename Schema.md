@@ -6,8 +6,7 @@
 | name             | string    | not null, unique      |
 | description      | text      | not null              |
 | max_guests       | integer   | not null              |
-| room_type        | string    | not null
-| spot_type_id     | integer   | not null, foreign key |
+| room_type        | string    | not null              |
 | address          | string    | not null              |
 | country          | string    | not null              |
 | state            | string    | not null              |
