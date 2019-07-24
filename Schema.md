@@ -12,11 +12,13 @@
 | country          | string    | not null              |
 | state            | string    | not null              |
 | city             | string    | not null              |
+| neighborhood     | string    | not null              |
 | bedrooms         | integer   | not null              |
 | bathrooms        | integer   | not null              |
 | avail_start_date | string    | not null              |
 | avail_end_date   | string    | not null              |
 | booking_id       | integer   | not null, foreign key |
+| rating_id        | integer   | not null, foreign key |
 
 # **Property Images** 
 
@@ -115,4 +117,11 @@
 | id          	| integer   	| not null, primary key 	|
 | start_date    | integer   	| not null, foreign key 	|
 | end_date   	| integer   	| not null, foreign key 	|
-|             	|           	|                       	|
+| guests        | integer       | not null               	|
+
+# **Ratings** 
+
+| column name 	| data type 	| details               	|
+|-------------	|-----------	|-----------------------	|
+| id          	| integer   	| not null, primary key 	|
+| rating        | integer   	| not null	                |
