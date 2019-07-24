@@ -33,7 +33,7 @@
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
-| property_id    | integer   | not null, foreign key |
+| spot_id        | integer   | not null, foreign key |
 | reviewer_id    | integer   | not null, foreign key |
 | comment        | text      | not null              |
 | rating         | integer   | not null              |
