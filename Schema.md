@@ -19,6 +19,7 @@
 | avail_end_date   | string    | not null              |
 | booking_id       | integer   | not null, foreign key |
 | rating_id        | integer   | not null, foreign key |
+| total_cost       | integer   | not null          
 
 # **Property Images** 
 
