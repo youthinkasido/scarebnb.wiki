@@ -39,7 +39,7 @@
 | created     | string    | not null              |
 | modified    | string    |                       |
 
-# **Spot Reviews**
+# **Reviews**
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
