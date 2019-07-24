@@ -15,8 +15,8 @@
 | neighborhood     | string    | not null              |
 | bedrooms         | integer   | not null              |
 | bathrooms        | integer   | not null              |
-| avail_start_date | string    | not null              |
-| avail_end_date   | string    | not null              |
+| avail_start_date | date      | not null              |
+| avail_end_date   | date      | not null              |
 | booking_id       | integer   | not null, foreign key |
 | rating_id        | integer   | not null, foreign key |
 | total_cost       | integer   | not null          
