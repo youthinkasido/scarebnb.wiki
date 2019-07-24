@@ -18,7 +18,7 @@
 | avail_start_date | date      | not null              |
 | avail_end_date   | date      | not null              |
 | booking_id       | integer   | not null, foreign key |
-| rating_id        | integer   | not null, foreign key |
+| rating           | integer   | not null, foreign key |
 | total_cost       | integer   | not null          
 
 # **Spot Images** 
