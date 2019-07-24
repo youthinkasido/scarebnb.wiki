@@ -49,3 +49,13 @@
 | created        | dateTime  | not null              |
 | modified       | dateTime  |                       |
 |                |           |                       |
+
+# **Property Ammenities** 
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| property_id | integer   | not null, foreign key |
+| amenity_id  | integer   | not null, foreign key |
+| created     | dateTime  | not null              |
+| modified    | dateTime  |                       |
