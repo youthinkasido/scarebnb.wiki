@@ -28,7 +28,6 @@
 | id            | integer   | not null, primary key |
 | property_id   | integer   | not null, foreign key |
 | image         | image     | not null              |
-| created       | integer   | not null, foreign key |
 
 # **Spot Type** 
 
