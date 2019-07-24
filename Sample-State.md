@@ -14,8 +14,6 @@
                 neighbourhood: 'map',
                 bedrooms: 2,
                 bathrooms: 2,
-                avail_start_date: 10/05/19, 
-                avail_end_date: 10/10/19,
                 rating: 10,
                 total_cost: 500.00,
                 amenities: ['gym', 'pool', 'spa' ,'beach', 'billiards']
