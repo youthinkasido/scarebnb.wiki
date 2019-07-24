@@ -16,3 +16,13 @@
 | stay_start_date  | string    | not null              |
 | stay_end_date    | string    | not null              |
 
+
+**Property Images** 
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| property_id   | integer   | not null, foreign key |
+| added_by_user | string    | not null              |
+| image         | img       | not null              |
+| created       | integer   | not null, foreign key |
