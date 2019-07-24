@@ -99,6 +99,7 @@
 | id          	| integer   	| not null, primary key 	|
 | comment     	| integer   	| not null, foreign key 	|
 | user_id   	| integer   	| not null, foreign key 	|
+| spot_id   	| integer   	| not null, foreign key 	|
 
 
 
