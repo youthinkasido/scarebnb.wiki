@@ -1,11 +1,12 @@
-# **Property**
+# **Spot**
 
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | id               | integer   | not null, primary key |
 | name             | string    | not null, unique      |
 | description      | text      | not null              |
-| user_id          | integer   | not null, foreign key |
+| max_guests       | integer   | not null              |
+| owner_id         | integer   | not null, foreign key |
 | property_type_id | integer   | not null, foreign key |
 | address          | string    | not null              |
 | country          | string    | not null              |
@@ -13,8 +14,8 @@
 | city             | string    | not null              |
 | bedrooms         | integer   | not null              |
 | bathrooms        | integer   | not null              |
-| stay_start_date  | string    | not null              |
-| stay_end_date    | string    | not null              |
+| avail_start_date | string    | not null              |
+| avail_end_date   | string    | not null              |
 | booking_id       | integer   | not null, foreign key |
 
 # **Property Images** 
