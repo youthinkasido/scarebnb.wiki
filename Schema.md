@@ -7,7 +7,7 @@
 | description      | text      | not null              |
 | max_guests       | integer   | not null              |
 | owner_id         | integer   | not null, foreign key |
-| property_type_id | integer   | not null, foreign key |
+| spot_type_id     | integer   | not null, foreign key |
 | address          | string    | not null              |
 | country          | string    | not null              |
 | state            | string    | not null              |
@@ -24,11 +24,10 @@
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | property_id   | integer   | not null, foreign key |
-| added_by_user | string    | not null              |
-| image         | img       | not null              |
+| image         | image     | not null              |
 | created       | integer   | not null, foreign key |
 
-# **Property Type** 
+# **Spot Type** 
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -38,7 +37,7 @@
 | created     | string    | not null              |
 | modified    | string    |                       |
 
-# **Property Reviews**
+# **Spot Reviews**
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -84,7 +83,7 @@
 | created_at      | dateTime  | not null                  |
 | updated_at      | dateTime  | not null                  |
 
-# **Spot Reviews ** 
+# **Spot Reviews** 
 | column name 	| data type 	| details               	|
 |-------------	|-----------	|-----------------------	|
 | id          	| integer   	| not null, primary key 	|
@@ -93,7 +92,7 @@
 |             	|           	|                       	|
 
 
-# **Spot Bookings ** 
+# **Spot Bookings** 
 | column name 	| data type 	| details               	|
 |-------------	|-----------	|-----------------------	|
 | id          	| integer   	| not null, primary key 	|
