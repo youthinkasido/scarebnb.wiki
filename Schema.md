@@ -50,7 +50,7 @@
 | modified       | dateTime  |                       |
 |                |           |                       |
 
-# **Property Ammenities** 
+# **Property Amenities** 
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -59,3 +59,14 @@
 | amenity_id  | integer   | not null, foreign key |
 | created     | dateTime  | not null              |
 | modified    | dateTime  |                       |
+
+# **Amenities** 
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| icon_image  | image     | not null              |
+| created     | dateTime  | not null              |
+| modified    | dateTime  |                       |
+
