@@ -5,6 +5,8 @@ Welcome to my Dare BNB Full Stack project!
 
 * [Sample State](https://github.com/youthinkasido/darebnb/wiki/Sample-State)
 
+* [MVP List](https://github.com/youthinkasido/darebnb/wiki/MVP-List)
 
+*
 
 * [Backend Routes](https://github.com/youthinkasido/darebnb/wiki/Backend-Routes)
