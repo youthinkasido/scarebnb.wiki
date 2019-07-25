@@ -7,6 +7,6 @@ Welcome to my Dare BNB Full Stack project!
 
 * [MVP List](https://github.com/youthinkasido/darebnb/wiki/MVP-List)
 
-*
+* [Frontend Routes and Components](https://github.com/youthinkasido/darebnb/wiki/Frontend-Routes-and-Components)
 
 * [Backend Routes](https://github.com/youthinkasido/darebnb/wiki/Backend-Routes)
