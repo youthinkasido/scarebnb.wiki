@@ -1,5 +1,5 @@
 Welcome to my Dare BNB Full Stack project!
--Dare BnB is an app that lets you choose dangerous spots to book for your next vacation!
+-Dare BnB is an app that lets you choose book dangerous spots for your next vacation!
 
 * [Schema](https://github.com/youthinkasido/fullstackproject/wiki/Schema)
 
