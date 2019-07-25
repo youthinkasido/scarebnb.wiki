@@ -10,7 +10,7 @@
 
 *   All spots can be viewed at once(index) 
 *   Spots can be shown individually upon click(show page)
-*   spots show a survival rate of the displayed spot location
+*   spots show a Danger rate of the displayed spot location
 *   Spots show rating and reviews
 
 ## **Bookings**
