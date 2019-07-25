@@ -1,1 +1,30 @@
-under construction
+Hosting on Heroku
+
+**New Account Creation**
+
+- User sign up, login, and logout
+- Demo login available for new user
+- user profile is shown after login/signup
+
+**Spots**
+
+*   All spots can be viewed at once(index) 
+*   Spots can be shown individually upon click(show page)
+*   spots show a survival rate
+*   Spots show rating and reviews
+
+**Bookings**
+*  user can book a spot 
+*  shows cost
+*  Accounts for spot availability 
+
+**Spots search (by location & availability) & Google Maps on search**
+* search a spot by location
+* search a spot by availability
+
+**Reviews**
+*  User can review spots 
+*  User can update reviews
+
+
+Production Readme
