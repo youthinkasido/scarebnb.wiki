@@ -1,0 +1,17 @@
+= Routes and Components
+
+
+/login = SessionForm
+
+/signup = CreateUserForm 
+
+/spots = SpotIndex 
+
+/spots/:spotId = shows the list below
+        SpotShow
+           SpotInfo
+           SpotPhotos
+           SpotReviews
+              CreateReviewForm
+           CreateBookingForm
+           Map
