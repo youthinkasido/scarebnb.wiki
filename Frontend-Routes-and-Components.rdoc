@@ -5,9 +5,10 @@
 
 /signup = CreateUserForm 
 
-/spots = SpotIndex 
+/spots = SpotsIndex
+            SpotIndexItem
 
-/spots/:spotId = shows the list below
+/spots/:spotId 
         SpotShow
            SpotInfo
            SpotPhotos
