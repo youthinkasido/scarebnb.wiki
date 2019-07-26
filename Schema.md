@@ -17,16 +17,7 @@
 | rating           | integer   | not null              |
 | spot_type        | string    | not null              |
 | icon_image       | image     | not null              |
-
-# **spot_Types** 
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null              |
-| icon_image  | image     | not null              |
-| created     | string    | not null              |
-| modified    | string    |                       |
+| modified         | dateTime  | not null
 
 # **reviews**
 
