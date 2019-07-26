@@ -23,6 +23,9 @@
 * /spots
    - SpotIndexItem
 
+* /users/:user_id
+   - BookedSpots
+
 * /spots/:spotId 
   - SpotShow
    - SpotInfo
