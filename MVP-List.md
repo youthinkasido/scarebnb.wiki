@@ -1,6 +1,6 @@
 ## **Hosting on Heroku**
 
-## **New Account Creation**
+## **New Account Creation** (2 days)
 
 - User sign up, login, and logout
 - Demo login available for new user
