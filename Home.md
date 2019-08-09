@@ -11,4 +11,4 @@ Welcome to my Dare BNB Full Stack project!
 
 * [Backend Routes](https://github.com/youthinkasido/darebnb/wiki/Backend-Routes)
 
-* [Production Readme] (https://github.com/youthinkasido/darebnb/wiki/Production-Readme)
+* [Production Readme](https://github.com/youthinkasido/darebnb/wiki/Production-Readme)
