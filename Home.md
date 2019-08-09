@@ -10,5 +10,3 @@ Welcome to my Dare BNB Full Stack project!
 * [Frontend Routes and Components](https://github.com/youthinkasido/darebnb/wiki/Frontend-Routes-and-Components)
 
 * [Backend Routes](https://github.com/youthinkasido/darebnb/wiki/Backend-Routes)
-
-* [Production Readme](https://github.com/youthinkasido/darebnb/wiki/Production-Readme)
