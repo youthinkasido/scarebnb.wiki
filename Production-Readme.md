@@ -20,5 +20,5 @@ for better or for worse!
 Users can book a spot by selecting a start and end date, as well as the number of 
 guests they plan to bring.
 
-- ** Bookings **
+- **Bookings**
 Users can see all there 
